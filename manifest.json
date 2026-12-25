@@ -1,0 +1,10 @@
+{
+  "wave": "I",
+  "bundles": [
+    {"file": "rigmesh-hardware.bundle", "repo": "Valgorithms/rigmesh-hardware", "base": "master", "branch": "feat/release-prebuilt-telemetry-probe", "head_sha": "b0f9b7419e3c44a452859c0680c0459a218ddf6b"},
+    {"file": "rigmesh-discord.bundle", "repo": "Valgorithms/rigmesh-discord", "base": "master", "branch": "docs/finalize-ram-cache-imports", "head_sha": "fa384cc813ada3dade5dbd83a9fd253503bb79e6"},
+    {"file": "rigmesh.bundle", "repo": "Valgorithms/rigmesh", "base": "master", "branch": "feat/wave-i-runtime-wiring-telemetry-ci", "head_sha": "da85e353639e2af37148ab921679b4cabccccc97"},
+    {"file": "pocket-stronghold-13.bundle", "repo": "Valgorithms/Pocket-Stronghold-13", "base": "master", "branch": "chore/bump-civ13-core-mesh-hooks", "head_sha": "12f8ae19d2f497634fa923027ed106b0d745403f"}
+  ],
+  "pin_latest_android_sha": "056d6a1e5a14620c55dcd82a13f76d88a40210a8"
+}
